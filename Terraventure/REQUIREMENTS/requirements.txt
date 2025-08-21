@@ -1,0 +1,2 @@
+django nltk requests pandas 
+pip
